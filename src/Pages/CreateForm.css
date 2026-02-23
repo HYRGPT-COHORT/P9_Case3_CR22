@@ -1,0 +1,113 @@
+/* CreateIssue and CreateProject Page Styles */
+
+.create-page {
+  display: flex;
+  min-height: 100vh;
+  background: linear-gradient(180deg, #0B1220 0%, #0A0F1A 55%, #070B12 100%);
+}
+
+.create-content {
+  margin-left: 270px;
+  flex: 1;
+  overflow-y: auto;
+  color: rgba(255, 255, 255, 0.92);
+}
+
+.create-main {
+  padding: 26px;
+}
+
+.create-card {
+  background: rgba(255, 255, 255, 0.04);
+  border: 1px solid rgba(255, 255, 255, 0.10);
+  border-radius: 14px;
+  box-shadow: 0 10px 26px rgba(0, 0, 0, 0.30);
+  padding: 28px;
+  color: rgba(255, 255, 255, 0.92);
+}
+
+.create-title {
+  font-weight: 900;
+  letter-spacing: 0.6px;
+  margin-bottom: 20px;
+  text-transform: uppercase;
+  color: rgba(255, 255, 255, 0.92);
+}
+
+.create-form-label {
+  color: rgba(255, 255, 255, 0.65);
+  font-weight: 700;
+}
+
+.create-form-control,
+.create-form-select,
+.create-form-textarea {
+  background-color: rgba(255, 255, 255, 0.03);
+  color: rgba(255, 255, 255, 0.92);
+  border-color: rgba(255, 255, 255, 0.10);
+  border-radius: 10px;
+  transition: border-color 0.15s ease, background 0.15s ease;
+}
+
+.create-form-control:focus,
+.create-form-select:focus,
+.create-form-textarea:focus {
+  background-color: rgba(255, 255, 255, 0.06);
+  border-color: rgba(134, 188, 37, 0.35);
+  color: rgba(255, 255, 255, 0.92);
+  box-shadow: 0 0 0 0.2rem rgba(134, 188, 37, 0.15);
+}
+
+.create-form-control::placeholder,
+.create-form-textarea::placeholder {
+  color: rgba(255, 255, 255, 0.45);
+}
+
+.create-form-select option {
+  background: #0B1220;
+  color: rgba(255, 255, 255, 0.92);
+}
+
+.create-error-text {
+  color: #ff6b6b;
+  font-size: 0.82rem;
+  font-weight: 700;
+  margin-top: 4px;
+}
+
+.create-submit-btn {
+  background: linear-gradient(90deg, #86BC25 0%, #C4D600 100%);
+  border: none;
+  color: #0B1220;
+  font-weight: 900;
+  padding: 12px 24px;
+  border-radius: 10px;
+  box-shadow: 0 10px 20px rgba(134, 188, 37, 0.18);
+  transition: opacity 0.15s ease, transform 0.15s ease;
+}
+
+.create-submit-btn:hover:not(:disabled) {
+  opacity: 0.9;
+  transform: translateY(-1px);
+}
+
+.create-submit-btn:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+.create-cancel-btn {
+  background: rgba(255, 255, 255, 0.06);
+  border: 1px solid rgba(255, 255, 255, 0.10);
+  color: rgba(255, 255, 255, 0.92);
+  font-weight: 800;
+  padding: 12px 24px;
+  border-radius: 10px;
+  transition: background 0.15s ease, border-color 0.15s ease;
+}
+
+.create-cancel-btn:hover {
+  background: rgba(255, 255, 255, 0.08);
+  border-color: rgba(255, 255, 255, 0.16);
+  color: rgba(255, 255, 255, 0.92);
+}

@@ -1,0 +1,134 @@
+/* IssueCard Component Styles */
+
+.issue-card {
+  border-radius: 14px;
+  box-shadow: 0 10px 26px rgba(0, 0, 0, 0.30);
+  transition: transform 0.15s ease, box-shadow 0.15s ease, border-color 0.15s ease;
+  border: 1px solid rgba(255, 255, 255, 0.10);
+  background: rgba(255, 255, 255, 0.04);
+  color: rgba(255, 255, 255, 0.92);
+  overflow: hidden;
+}
+
+.issue-card.clickable {
+  cursor: pointer;
+}
+
+.issue-card:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 16px 40px rgba(0, 0, 0, 0.45);
+  border-color: rgba(255, 255, 255, 0.16);
+}
+
+.issue-card-body {
+  padding: 14px;
+}
+
+.issue-card-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: start;
+  margin-bottom: 10px;
+}
+
+.issue-card-id {
+  margin-bottom: 0;
+  font-size: 0.85rem;
+  color: rgba(255, 255, 255, 0.65);
+  font-weight: 800;
+}
+
+.issue-card-date {
+  color: rgba(255, 255, 255, 0.45);
+  font-weight: 700;
+}
+
+.issue-card-summary {
+  margin-bottom: 6px;
+  font-weight: 800;
+  letter-spacing: 0.2px;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+  color: rgba(255, 255, 255, 0.92);
+  font-size: 1rem;
+}
+
+.issue-card-description {
+  overflow: hidden;
+  text-overflow: ellipsis;
+  display: -webkit-box;
+  -webkit-line-clamp: 2;
+  line-clamp: 2;
+  -webkit-box-orient: vertical;
+  line-height: 1.5;
+  margin-bottom: 14px;
+  font-size: 0.85rem;
+  color: rgba(255, 255, 255, 0.65);
+  font-weight: 600;
+}
+
+.issue-card-badges {
+  display: flex;
+  gap: 10px;
+  margin-bottom: 14px;
+  align-items: center;
+}
+
+.issue-card-priority-badge {
+  font-size: 0.75rem;
+  font-weight: 800;
+}
+
+.issue-card-status-badge {
+  background: rgba(255, 255, 255, 0.06);
+  color: rgba(255, 255, 255, 0.92);
+  border: 1px solid rgba(255, 255, 255, 0.10);
+  border-radius: 10px;
+  padding: 5px 10px;
+  font-size: 0.72rem;
+  font-weight: 800;
+  text-transform: uppercase;
+  letter-spacing: 0.4px;
+}
+
+.issue-card-footer {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.issue-card-assignee-section {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.issue-card-assignee-avatar {
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  background-color: rgba(255, 255, 255, 0.08);
+  background-size: cover;
+  background-position: center;
+  border: 2px solid rgba(255, 255, 255, 0.10);
+  flex-shrink: 0;
+  box-shadow: 0 6px 14px rgba(0, 0, 0, 0.30);
+}
+
+.issue-card-assignee-info {
+  min-width: 0;
+}
+
+.issue-card-assignee-name {
+  font-weight: 900;
+  color: rgba(255, 255, 255, 0.92);
+  display: block;
+  line-height: 1.1;
+}
+
+.issue-card-assignee-label {
+  color: rgba(255, 255, 255, 0.45);
+  font-weight: 700;
+  display: block;
+}

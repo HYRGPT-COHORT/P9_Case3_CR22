@@ -1,0 +1,94 @@
+/* Dashboard Common Styles (used by both AssigneeDashboard and ProjectOwnerDashboard) */
+
+.dashboard-page {
+  display: flex;
+  min-height: 100vh;
+  background: linear-gradient(180deg, #0B1220 0%, #0A0F1A 55%, #070B12 100%);
+}
+
+.dashboard-content {
+  margin-left: 270px;
+  flex: 1;
+  overflow-y: auto;
+  color: rgba(255, 255, 255, 0.92);
+}
+
+.dashboard-main {
+  padding: 26px;
+}
+
+.dashboard-loading {
+  height: 100vh;
+  background: linear-gradient(180deg, #0B1220 0%, #0A0F1A 55%, #070B12 100%);
+}
+
+.dashboard-spinner {
+  color: rgba(255, 255, 255, 0.75);
+}
+
+.dashboard-status-column {
+  margin-bottom: 14px;
+}
+
+.dashboard-empty-state {
+  color: rgba(255, 255, 255, 0.65);
+  font-size: 0.875rem;
+  margin-bottom: 0;
+}
+
+.dashboard-filters-card {
+  background: rgba(255, 255, 255, 0.04);
+  border: 1px solid rgba(255, 255, 255, 0.10);
+  border-radius: 14px;
+  box-shadow: 0 10px 26px rgba(0, 0, 0, 0.30);
+  color: rgba(255, 255, 255, 0.92);
+  padding: 20px;
+  margin-bottom: 24px;
+}
+
+.dashboard-filters-title {
+  font-weight: 900;
+  letter-spacing: 0.6px;
+  margin-bottom: 20px;
+  text-transform: uppercase;
+  color: rgba(255, 255, 255, 0.92);
+}
+
+.dashboard-filter-label {
+  color: rgba(255, 255, 255, 0.65);
+  font-weight: 700;
+  margin-bottom: 8px;
+}
+
+.dashboard-filter-control {
+  background-color: rgba(255, 255, 255, 0.03);
+  color: rgba(255, 255, 255, 0.92);
+  border-color: rgba(255, 255, 255, 0.10);
+  border-radius: 10px;
+}
+
+.dashboard-filter-control:focus {
+  background-color: rgba(255, 255, 255, 0.06);
+  border-color: rgba(134, 188, 37, 0.35);
+  color: rgba(255, 255, 255, 0.92);
+  box-shadow: 0 0 0 0.2rem rgba(134, 188, 37, 0.15);
+}
+
+.dashboard-filter-control option {
+  background: #0B1220;
+  color: rgba(255, 255, 255, 0.92);
+}
+
+.dashboard-filter-control:disabled {
+  background-color: rgba(255, 255, 255, 0.03);
+  color: rgba(255, 255, 255, 0.92);
+  border-color: rgba(255, 255, 255, 0.10);
+  opacity: 1;
+  cursor: not-allowed;
+}
+
+.dashboard-project-info {
+  color: rgba(255, 255, 255, 0.65);
+  margin-bottom: 20px;
+  font-weight: 700;
+}

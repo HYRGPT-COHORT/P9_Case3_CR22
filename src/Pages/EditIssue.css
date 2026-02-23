@@ -1,0 +1,27 @@
+/* EditIssue Page Styles */
+
+.edit-page {
+  display: flex;
+  min-height: 100vh;
+  background: linear-gradient(180deg, #0B1220 0%, #0A0F1A 55%, #070B12 100%);
+}
+
+.edit-content {
+  margin-left: 270px;
+  flex: 1;
+  overflow-y: auto;
+  color: rgba(255, 255, 255, 0.92);
+}
+
+.edit-main {
+  padding: 30px;
+}
+
+.edit-loading {
+  height: 100vh;
+  background: linear-gradient(180deg, #0B1220 0%, #0A0F1A 55%, #070B12 100%);
+}
+
+.edit-spinner {
+  color: rgba(255, 255, 255, 0.75);
+}
